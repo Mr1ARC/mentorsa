@@ -1,0 +1,45 @@
+{
+  "app": {
+    "name": "MentorSA API",
+    "version": "1.0.0",
+    "api_prefix": "/api/v1",
+    "debug": true,
+    "host": "0.0.0.0",
+    "port": 8000
+  },
+  "security": {
+    "secret_key": "your-secret-key",
+    "algorithm": "HS256",
+    "access_token_expire_minutes": 11520
+  },
+  "firebase": {
+    "project_id": "",
+    "private_key_id": "",
+    "private_key": "",
+    "client_email": "",
+    "client_id": "",
+    "client_cert_url": "",
+    "api_key": "",
+    "auth_domain": "",
+    "storage_bucket": "",
+    "messaging_sender_id": "",
+    "app_id": ""
+  },
+  "cors": {
+    "allow_origins": ["*"],
+    "allow_credentials": true,
+    "allow_methods": ["*"],
+    "allow_headers": ["*"]
+  },
+  "database": {
+    "collections": {
+      "users": "users",
+      "messages": "messages",
+      "conversations": "conversations",
+      "notifications": "notifications",
+      "posts": "posts",
+      "comments": "comments",
+      "mentorship_requests": "mentorship_requests"
+    }
+  }
+}
